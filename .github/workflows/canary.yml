@@ -228,7 +228,20 @@ jobs:
           name: canary-mac
           path: canary/payload.txt
           retention-days: 1
-      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+      # GitHub's ListArtifacts can miss an artifact for a moment after FinalizeArtifact
+      # returns (CMY-168): a download 0.1-0.2 s later fails "Artifact not found" about
+      # half the time, also with no Codemany proxy in the path. One retry after 10 s
+      # still demands the same artifact with the same content.
+      - id: download
+        continue-on-error: true
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: canary-mac
+          path: downloaded
+      - if: steps.download.outcome == 'failure'
+        run: echo "::warning::canary-mac not listed yet, retrying in 10 s (CMY-168)" && sleep 10
+      - if: steps.download.outcome == 'failure'
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: canary-mac
           path: downloaded
