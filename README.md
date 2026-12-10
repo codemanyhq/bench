@@ -95,9 +95,9 @@ Public code? GitHub runs it for free, on a bigger Linux computer. See **More num
 
 | Project | GitHub | Waited | Codemany | Waited | Result |
 | --- | --- | --- | --- | --- | --- |
-| ripgrep | 29s | 2s | 13s | 26s | 2.2× faster |
-| Hugo | 1m 05s | 2s | 31s | 1m 43s | 2.1× faster |
-| react.dev | 1m 46s | 2s | 1m 22s | 3m 44s | 1.3× faster |
+| ripgrep | 29s | 2s | 13s | 25s | 2.2× faster |
+| Hugo | 1m 04s | 2s | 31s | 1m 42s | 2.1× faster |
+| react.dev | 1m 44s | 2s | 1m 22s | 3m 42s | 1.3× faster |
 | Excalidraw | 1m 16s | 0s | 1m 12s | 45s | 1.1× faster |
 | SwiftLint | 16m 01s | 2s | 3m 30s | 3s | 4.6× faster |
 
@@ -105,9 +105,9 @@ Public code? GitHub runs it for free, on a bigger Linux computer. See **More num
 
 | Project | GitHub | Waited | Codemany | Waited | Result |
 | --- | --- | --- | --- | --- | --- |
-| ripgrep | 12s | 2s | 5s | 1m 13s | 2.3× faster |
-| Hugo | 2s | 2s | 2s | 2m 56s | about the same |
-| react.dev | 1m 11s | 2s | 35s | 6m 24s | 2.0× faster |
+| ripgrep | 12s | 2s | 5s | 1m 12s | 2.4× faster |
+| Hugo | 2s | 2s | 2s | 2m 55s | about the same |
+| react.dev | 1m 10s | 2s | 35s | 6m 20s | 2.0× faster |
 | Excalidraw | 3s | 0s | 2s | 28s | 1.5× faster |
 | SwiftLint | 4m 38s | 2s | 3m 13s | 4m 28s | 1.4× faster |
 
