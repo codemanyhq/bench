@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T11:16:48.074Z",
-  "privbars": "\n<div class=\"r\"><span>SwiftLint</span><span class=\"b\"><i style=\"width:100%\"></i></span><span class=\"x\">4.5×</span></div>\n<div class=\"r\"><span>Hugo</span><span class=\"b\"><i style=\"width:93%\"></i></span><span class=\"x\">4.2×</span></div>\n<div class=\"r\"><span>ripgrep</span><span class=\"b\"><i style=\"width:84%\"></i></span><span class=\"x\">3.8×</span></div>\n<div class=\"r\"><span>react.dev</span><span class=\"b\"><i style=\"width:44%\"></i></span><span class=\"x\">2.0×</span></div>\n<div class=\"r\"><span>Excalidraw</span><span class=\"b\"><i style=\"width:28%\"></i></span><span class=\"x\">1.3×</span></div>\n",
+  "updatedAt": "2026-12-22T16:17:35.357Z",
+  "privbars": "\n<div class=\"r\"><span>SwiftLint</span><span class=\"b\"><i style=\"width:100%\"></i></span><span class=\"x\">4.5×</span></div>\n<div class=\"r\"><span>Hugo</span><span class=\"b\"><i style=\"width:88%\"></i></span><span class=\"x\">4.0×</span></div>\n<div class=\"r\"><span>ripgrep</span><span class=\"b\"><i style=\"width:78%\"></i></span><span class=\"x\">3.5×</span></div>\n<div class=\"r\"><span>react.dev</span><span class=\"b\"><i style=\"width:44%\"></i></span><span class=\"x\">2.0×</span></div>\n<div class=\"r\"><span>Excalidraw</span><span class=\"b\"><i style=\"width:29%\"></i></span><span class=\"x\">1.3×</span></div>\n",
   "privrange": "1.3× to 4.5×",
   "privrangex": "1.3x to 4.5x",
-  "privpairs": "11–28",
-  "privnote": "Linux rests on 11–28 matched runs so far (private Linux timed since Nov 7); SwiftLint on 24. Site headline: 2.8×."
+  "privpairs": "12–28",
+  "privnote": "Linux rests on 12–28 matched runs so far (private Linux timed since Nov 7); SwiftLint on 23. Site headline: 2.8×."
 }
