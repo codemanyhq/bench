@@ -16,13 +16,13 @@ Time to build each project from scratch, for **private code** (the middle of the
 
 | Project | GitHub | Codemany | Codemany is… | Check it |
 | --- | --- | --- | --- | --- |
-| ripgrep | 45s | 14s | **3.2× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52286574611/job/161725636194) |
-| Hugo | 2m 11s | 35s | **3.7× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52286574611/job/161725636670) |
-| react.dev | 2m 49s | 1m 22s | **2.1× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52286574611/job/161725637097) |
-| Excalidraw | 1m 55s | 1m 23s | **1.4× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52286574611/job/161725636666) |
-| SwiftLint | 15m 14s | 3m 30s | **4.4× faster** | [GitHub](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467309159) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467309298) |
+| ripgrep | 44s | 14s | **3.1× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467309633) |
+| Hugo | 2m 17s | 37s | **3.7× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467309846) |
+| react.dev | 2m 49s | 1m 22s | **2.1× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467309744) |
+| Excalidraw | 1m 55s | 1m 24s | **1.4× faster** | GitHub (private run) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467310440) |
+| SwiftLint | 15m 24s | 3m 31s | **4.4× faster** | [GitHub](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467309159) · [Codemany](https://github.com/codemanyhq/bench/actions/runs/52506453697/job/162467309298) |
 
-† Timed on GitHub's public 4-core computer. Private times arrive Tuesday, December 29.
+† Timed on GitHub's public 4-core computer. Private times arrive Wednesday, December 30.
 
 Public code? GitHub runs it for free, on a bigger Linux computer. See **More numbers**.
 
@@ -70,11 +70,11 @@ Public code? GitHub runs it for free, on a bigger Linux computer. See **More num
 
 | Project | GitHub | Waited | Codemany | Waited | Result | GitHub price¹ |
 | --- | --- | --- | --- | --- | --- | --- |
-| ripgrep | 45s | 2s | 14s | 13s | 3.2× faster | $0.01 |
-| Hugo | 2m 11s | 3s | 35s | 1m 23s | 3.7× faster | $0.02 |
-| react.dev | 2m 49s | 2s | 1m 22s | 2m 51s | 2.1× faster | $0.02 |
-| Excalidraw | 1m 55s | 7s | 1m 23s | 1m 16s | 1.4× faster | $0.01 |
-| SwiftLint | 15m 14s | 2s | 3m 30s | 2s | 4.4× faster | $0.98 |
+| ripgrep | 44s | 3s | 14s | 12s | 3.1× faster | $0.01 |
+| Hugo | 2m 17s | 3s | 37s | 1m 23s | 3.7× faster | $0.02 |
+| react.dev | 2m 49s | 2s | 1m 22s | 2m 41s | 2.1× faster | $0.02 |
+| Excalidraw | 1m 55s | 7s | 1m 24s | 1m 00s | 1.4× faster | $0.01 |
+| SwiftLint | 15m 24s | 2s | 3m 31s | 2s | 4.4× faster | $0.99 |
 
 ### Private code, with saved files
 
@@ -85,31 +85,31 @@ Public code? GitHub runs it for free, on a bigger Linux computer. See **More num
 
 | Project | GitHub | Waited | Codemany | Waited | Result | GitHub price¹ |
 | --- | --- | --- | --- | --- | --- | --- |
-| ripgrep | 24s | 2s | 5s | 51s | 4.8× faster | <$0.01 |
-| Hugo | 4s | 2s | 2s | 2m 26s | 2.0× faster | <$0.01 |
-| react.dev | 2m 07s | 2s | 36s | 5m 06s | 3.6× faster | $0.02 |
+| ripgrep | 24s | 2s | 5s | 50s | 4.7× faster | <$0.01 |
+| Hugo | 4s | 2s | 2s | 2m 16s | 2.0× faster | <$0.01 |
+| react.dev | 2m 07s | 2s | 35s | 4m 33s | 3.6× faster | $0.02 |
 | Excalidraw | 2s † | 0s | 2s | 26s | about the same | <$0.01 |
-| SwiftLint | 4m 13s | 2s | 3m 11s | 3m 57s | 1.3× faster | $0.31 |
+| SwiftLint | 4m 15s | 1s | 3m 24s | 1m 59s | 1.2× faster | $0.31 |
 
 ### Public code (free on GitHub), from scratch
 
 | Project | GitHub | Waited | Codemany | Waited | Result |
 | --- | --- | --- | --- | --- | --- |
-| ripgrep | 29s | 2s | 14s | 12s | 2.1× faster |
-| Hugo | 1m 03s | 1s | 35s | 1m 23s | 1.8× faster |
-| react.dev | 1m 46s | 2s | 1m 22s | 2m 41s | 1.3× faster |
+| ripgrep | 29s | 1s | 14s | 12s | 2.1× faster |
+| Hugo | 1m 03s | 1s | 37s | 1m 22s | 1.7× faster |
+| react.dev | 1m 46s | 2s | 1m 22s | 2m 35s | 1.3× faster |
 | Excalidraw | 1m 16s | 0s | 1m 24s | 1m 00s | 1.1× slower |
-| SwiftLint | 15m 14s | 2s | 3m 30s | 2s | 4.4× faster |
+| SwiftLint | 15m 24s | 2s | 3m 31s | 2s | 4.4× faster |
 
 ### Public code (free on GitHub), with saved files
 
 | Project | GitHub | Waited | Codemany | Waited | Result |
 | --- | --- | --- | --- | --- | --- |
 | ripgrep | 10s | 2s | 5s | 50s | 2.0× faster |
-| Hugo | 2s | 1s | 2s | 2m 16s | about the same |
-| react.dev | 1m 09s | 1s | 35s | 4m 31s | 2.0× faster |
+| Hugo | 2s | 1s | 2s | 2m 12s | about the same |
+| react.dev | 1m 10s | 1s | 35s | 4m 26s | 2.0× faster |
 | Excalidraw | 2s | 0s | 2s | 26s | about the same |
-| SwiftLint | 4m 13s | 2s | 3m 11s | 3m 57s | 1.3× faster |
+| SwiftLint | 4m 15s | 1s | 3m 24s | 1m 59s | 1.2× faster |
 
 ¹ What one GitHub build costs for private code, at the prices in [The computers](#the-computers). Public code is free.
 
